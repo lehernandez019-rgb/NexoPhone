@@ -47,11 +47,23 @@
     </nav>
 
 
+    <!-- icono carrito de compras -->
+    <div class="header-carry">
+
+    <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>  
+
+  
+
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+    </div>
     </div>
   </header>
 
@@ -86,8 +98,8 @@
         <div class="media-card__shade" aria-hidden="true"></div>
 
         <div class="media-card__content">
-          <p class="media-card__number"> IPHONE 18</p>
-          <h2 class="media-card__title">MODELOS<br>IPHONE 18</h2>
+          <p class="media-card__number"> IPHONE</p>
+          <h2 class="media-card__title">MODELOS<br>IPHONE </h2>
           <a class="media-card__link" href="#contacto">Modelos<span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -183,6 +195,9 @@
 
 <!--=========SECCION PARA EL CARRITO DE COMPRAS =========-->
 
+<div class="nexophone-grid" id="nexophone-grid"></div> 
+
+
 
 <!--=========SECCION PARA LAS PROMOCIONES, OFERTAS O NOTICIAS =========-->
 <section id="contacto" class="newsletter">
@@ -201,6 +216,39 @@
 
 
     </main>
+
+    <!--======================== iMPORTANTE: CARRO DE COMPRAS=======================-->
+
+    <div class="cart-nexophone" id="cart-nexophone" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-nexophone-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-nexophone-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-nexophone-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
 
     <!--====================== SECCION FOOTER ==================-->
 <footer class="footer-nexophone">

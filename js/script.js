@@ -188,3 +188,77 @@ videoCards.forEach((card) => {
   });
 });
 
+// Menu de NexoPhone //
+
+const menuproductosnexophone = [
+    {
+      id: 1,
+      nombre: "IPHONE 16e",
+      categoria: "MODELOS IPHONE",
+      image:"img/16e.jpg",
+      etiqueta: "Escencial",
+      descripcion: "Potencia, elegancia y rendimiento excepcional en un diseño moderno con chip A18.",
+      precio: 19999
+    },
+    {
+      id: 2,
+      nombre: "IPHONE 16",
+      categoria: "MODELOS IPHONE",
+      image: "img/16.jpg",
+      etiqueta: "Mas vendido",
+      descripcion: "Diseño sofisticado, cámara avanzada y rendimiento extraordinario para tu día a día.",
+      precio: 19999
+    },
+    {
+      id: 3,
+      nombre: "IPHONE 16 Plus",
+      categoria: "MODELOS IPHONE",
+      image:"img1/16plus.jpg",
+      etiqueta: "Pantalla XL",
+      descripcion: "Disfruta una pantalla de 6.7 pulgadas, gran autonomía y una experiencia visual envolvente.",
+      precio: 22999
+    },
+    {
+      id: 4,
+      nombre: "IPHONE 16 Pro",
+      categoria: "MODELOS IPHONE",
+      image:"img/16pro.jpg",
+      etiqueta: "PREMIUM",
+      descripcion: "Diseño de titanio, cámaras profesionales y potencia superior con el chip A18 Pro.",
+      precio: 25999
+    },
+    {
+      id: 5,
+      nombre: "IPHONE 16 PRO MAX",
+      categoria: "MODELOS IPHONE",
+      image:"img/16promax.jpg",
+      etiqueta: "Alta Gama",
+      descripcion: "Crujientes papas doradas con sal de mar y dip de ajo rostizado.",
+      precio: 30900
+    },
+    {
+      id: 6,
+      nombre: "IPHONE 17",
+      categoria: "MODELOS IPHONE",
+      image:"img/17.jpg",
+      etiqueta: "Nueva Generacion",
+      descripcion: "Innovación, fluidez y tecnología avanzada con un diseño que destaca en cada detalle.",
+      precio: 19999
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];
